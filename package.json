@@ -1,0 +1,9 @@
+{
+  "name": "h3-sol-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "corpus:valid:count": "node scripts/count-valid-h3-corpus.mjs --max-resolution 15"
+  }
+}

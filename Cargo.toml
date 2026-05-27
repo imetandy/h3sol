@@ -1,0 +1,27 @@
+[package]
+name = "h3-sol"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Tiny dependency-free H3 Cell index validator for Solana programs"
+include = [
+    "/src/**",
+    "/examples/**",
+    "/scripts/count-valid-h3-corpus.mjs",
+    "/Cargo.toml",
+    "/Cargo.lock",
+    "/README.md",
+    "/SPEC.md",
+    "/CODEX_TASK.md",
+    "/package.json",
+    "/package-lock.json",
+    "/h3-sol-logo.png",
+]
+
+[workspace]
+resolver = "2"
+
+[dependencies]
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
