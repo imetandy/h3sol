@@ -4,17 +4,17 @@ version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
 description = "Tiny dependency-free H3 Cell index validator for Solana programs"
+repository = "https://github.com/imetandy/h3sol"
+readme = "README.md"
+keywords = ["h3", "solana", "geospatial", "no-std"]
+categories = ["algorithms", "no-std"]
 include = [
     "/src/**",
     "/examples/**",
-    "/scripts/count-valid-h3-corpus.mjs",
     "/Cargo.toml",
     "/Cargo.lock",
     "/README.md",
     "/SPEC.md",
-    "/CODEX_TASK.md",
-    "/package.json",
-    "/package-lock.json",
     "/h3-sol-logo.png",
 ]
 

@@ -4,6 +4,12 @@
 
 # H3-SOL
 
+<p align="center">
+  <a href="https://crates.io/crates/h3-sol">
+    <img src="https://img.shields.io/crates/v/h3-sol?logo=rust&style=for-the-badge" alt="h3-sol on crates.io">
+  </a>
+</p>
+
 `h3-sol` is a tiny Rust library for checking H3 Cell IDs inside another
 program.
 
